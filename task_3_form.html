@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Donation Form</title>
+    <link rel="stylesheet" href="task_3_style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Make a Donation</h2>
+        <form id="donationForm" novalidate>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone:</label>
+            <input type="text" id="phone" name="phone" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+
+            <label for="amount">Donation Amount:</label>
+            <input type="number" id="amount" name="amount" required>
+
+            <label for="terms">
+                <input type="checkbox" id="terms"> I agree to the terms and conditions
+            </label>
+
+            <button type="submit">Donate Now</button>
+        </form>
+    </div>
+
+    <script src="task_3_valid.js"></script>
+</body>
+</html>
